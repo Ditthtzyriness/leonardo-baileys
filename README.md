@@ -1,6 +1,12 @@
+<div align="center">
+
+# LEONARDO BAILEYS
+
 <p align="center">
-  <img src="assets/banner.svg" alt="Leonardo Baileys" width="100%" />
+  <img src="https://raw.githubusercontent.com/Ditthtzyriness/Ditthtzyriness/refs/heads/main/hands.jpeg" width="220" alt="Leonardo Baileys" />
 </p>
+
+</div>
 
 <div align="center">
 
