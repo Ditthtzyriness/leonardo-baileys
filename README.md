@@ -75,7 +75,7 @@ const {
 import makeWASocket, { Browsers } from 'leonardo-baileys';
 
 const client = makeWASocket({
-  browser: Browsers.ubuntu('Chrome')
+  browser: Browsers.leonardo("Chrome")
 });
 
 client.ev.on('connection.update', ({ connection, qr }) => {
@@ -92,7 +92,7 @@ async function start() {
   const { version } = await fetchLatestWaWebVersion();
 
   const client = makeWASocket({
-    browser: Browsers.ubuntu('Chrome'),
+    browser: Browsers.leonardo("Chrome"),
     printQRInTerminal: false,
     version,
     aiLabel: false
@@ -230,3 +230,14 @@ npm run lint
 - **Maintainer**: [Leonardo (Ditthtzyriness)](https://github.com/Ditthtzyriness)
 - **Upstream Foundation**: Built on [Baileys](https://github.com/WhiskeySockets/Baileys), originally created by [Adhiraj Singh](https://github.com/adiwajshing) and the WhiskeySockets community. See [LICENSE](LICENSE) for full copyright notices.
 - **Disclaimer**: This project is **not** affiliated with or endorsed by WhatsApp. Use responsibly.
+
+---
+
+## Leonardo Gacor Features (2.2.0)
+
+- `Browsers.leonardo("Chrome")` custom device fingerprint
+- `autoViewStatus: true` & `autoReactStatus: "🔥"`
+- `antiCall: true` & `antiCallMessage`
+- `sock.sendHidetag(jid, text)`
+- `sock.sendCarousel(jid, cards, options)`
+- `autoCleanSessionDir: "./session"`
