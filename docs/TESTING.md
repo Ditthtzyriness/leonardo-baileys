@@ -1,0 +1,1 @@
+# Testing\n\nRun `npm test` for deterministic unit and smoke tests. The suite does not connect to WhatsApp. Add regression tests for every bug, isolate network-dependent tests, and run against supported Node.js LTS versions.\n

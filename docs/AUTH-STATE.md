@@ -1,0 +1,1 @@
+# Authentication state\n\nPersist credentials and signal keys using the provided auth-state helpers or a storage backend designed for durable writes. Restrict file/database permissions. Never commit auth folders, expose pairing codes, or copy session data into logs.\n

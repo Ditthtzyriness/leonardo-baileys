@@ -1,0 +1,1 @@
+# Connection lifecycle\n\nUse `connection.update` to observe `connecting`, `open`, and `close` transitions. Keep a single owner for socket lifecycle, avoid starting overlapping reconnect loops, and close resources during shutdown. Reconnect policy must respect disconnect reason and authentication state.\n

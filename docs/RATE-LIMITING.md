@@ -1,0 +1,1 @@
+# Rate limiting\n\nThe token bucket helper provides a local process-level limit. It is not distributed across replicas and does not encode WhatsApp policy. Coordinate limits externally when running multiple workers.\n

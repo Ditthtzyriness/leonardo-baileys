@@ -1,0 +1,1 @@
+# Plugin guide\n\nRegister plugins with `Plugins.PluginRegistry`. Each plugin may implement `start(context)` and `stop(context)`. Use `Plugins.HookBus` for named async hooks. Keep plugin initialization reversible and clean up resources on stop.\n

@@ -1,0 +1,1 @@
+# Media handling\n\nPrefer streams for large media where supported by the existing media helpers. Set upload limits, validate content type independently of file extension, and remove temporary files after use.\n

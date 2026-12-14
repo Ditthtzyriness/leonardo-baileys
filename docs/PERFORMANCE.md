@@ -1,0 +1,1 @@
+# Performance notes\n\nMeasure before optimizing. Track event-loop delay, heap usage, queue depth, reconnect frequency, and message processing latency. Bound concurrency and avoid retaining complete media buffers or unbounded event histories.\n

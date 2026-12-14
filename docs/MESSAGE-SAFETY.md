@@ -1,0 +1,1 @@
+# Message handling safety\n\nValidate destination JIDs and payload sizes before sending. Avoid logging message bodies by default. Retry only when the operation is known to be idempotent; a transport timeout does not prove that a message was not delivered.\n

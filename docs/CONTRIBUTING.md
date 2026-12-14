@@ -1,0 +1,1 @@
+# Contributing\n\nAdd focused tests, keep helpers dependency-light, preserve existing public exports, and document behavior and limitations. Avoid protocol changes without a reproducible trace and regression test.\n

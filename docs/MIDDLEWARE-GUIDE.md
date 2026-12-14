@@ -1,0 +1,1 @@
+# Middleware guide\n\n`Middleware.compose()` runs async middleware in order. Each middleware receives `(context, next)`. Call `next()` at most once. Middleware should pass errors upward rather than silently swallowing failures.\n

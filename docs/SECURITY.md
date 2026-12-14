@@ -1,0 +1,1 @@
+# Security checklist\n\n- Keep auth state and pairing codes private.\n- Do not disable TLS verification.\n- Avoid untrusted URL fetches and local-file URL schemes.\n- Redact credentials before logs leave the process.\n- Keep dependencies updated and review supply-chain changes.\n- Apply rate and concurrency controls to outbound work.\n

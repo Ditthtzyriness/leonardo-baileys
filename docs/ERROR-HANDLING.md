@@ -1,0 +1,1 @@
+# Error handling\n\nDistinguish validation errors, authentication failures, network failures, timeouts, and remote disconnects. Preserve error causes when wrapping exceptions and never interpret a timeout as proof that a remote operation failed.\n

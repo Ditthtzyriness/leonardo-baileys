@@ -1,0 +1,1 @@
+# Deployment checklist\n\nPin Node.js and dependency versions, persist auth state, configure graceful shutdown, monitor memory and event-loop health, and test reconnect behavior in staging. Keep secrets out of source control and build logs.\n

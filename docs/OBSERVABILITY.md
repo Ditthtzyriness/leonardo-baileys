@@ -1,0 +1,1 @@
+# Observability guide\n\nUse counters and gauges for operational signals, not high-cardinality identifiers. Redact secrets before exporting structured logs. Avoid recording message contents or personal data unless required and appropriately protected.\n

@@ -1,0 +1,1 @@
+# Compatibility\n\nThe project is ESM. The package keeps the existing default socket export and adds opt-in namespaces. Confirm CommonJS interop on the exact Node.js runtime used by your application.\n
