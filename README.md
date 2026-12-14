@@ -233,7 +233,7 @@ npm run lint
 
 ---
 
-## Leonardo Gacor Features (2.3.0)
+## Leonardo Gacor Features (2.6.0)
 
 - `Browsers.leonardo("Chrome")` custom device fingerprint
 - `autoViewStatus: true` & `autoReactStatus: "🔥"`
@@ -249,3 +249,4 @@ npm run lint
 - `sock.resolveJid(jid, groupJid)` (LID <-> JID converter)
 - `sock.onGroupMember(...)` (`join`, `leave`, `promote`, `demote`)
 - `sock.setBio(text)` & `sock.getAvatar(jid)`
+- `sock.unwrapMessage(msg)` & `sock.sendUniversal(jid, payload)` (universal all-version message wrapper/unwrapper: viewOnce V1/V2, ephemeral, edited, buttons, list, carousel, media & text)
