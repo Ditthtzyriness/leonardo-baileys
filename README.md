@@ -1,4 +1,6 @@
-# <div align="center">LEONARDO BAILEYS</div>
+<p align="center">
+  <img src="assets/banner.svg" alt="Leonardo Baileys" width="100%" />
+</p>
 
 <div align="center">
 
@@ -20,7 +22,7 @@ Requires **Node.js 20+** (ESM-only package; see [Import](#import)).
 Directly from GitHub:
 ```bash
 npm install github:Ditthtzyriness/leonardo-baileys
->```
+```
 
 Or add it to your `package.json`:
 ```json
