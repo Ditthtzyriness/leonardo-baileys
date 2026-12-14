@@ -1,0 +1,22 @@
+name: Publish to GitHub Packages
+on:
+  release:
+    types: [published]
+jobs:
+  publish-gpr:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          registry-url: https://npm.pkg.github.com
+          scope: "@ditthtzyriness"
+      - run: |
+          node -e 'const fs=require("fs");const p=JSON.parse(fs.readFileSync("package.json"));p.name="@ditthtzyriness/leonardo-baileys";p.publishConfig={registry:"https://npm.pkg.github.com"};fs.writeFileSync("package.json",JSON.stringify(p,null,2));'
+      - run: npm publish --ignore-scripts
+        env:
+          NODE_AUTH_TOKEN: ${{secrets.GITHUB_TOKEN}}
