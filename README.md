@@ -233,7 +233,7 @@ npm run lint
 
 ---
 
-## Leonardo Gacor Features (2.2.0)
+## Leonardo Gacor Features (2.3.0)
 
 - `Browsers.leonardo("Chrome")` custom device fingerprint
 - `autoViewStatus: true` & `autoReactStatus: "🔥"`
@@ -241,3 +241,11 @@ npm run lint
 - `sock.sendHidetag(jid, text)`
 - `sock.sendCarousel(jid, cards, options)`
 - `autoCleanSessionDir: "./session"`
+- `antiDelete: true` & `antiDeleteForwardTo` (recover revoked messages)
+- `humanizePresence: true` (auto-typing/recording before reply)
+- `autoReadChat: true`
+- `sock.sendButton(...)` & `sock.sendList(...)` (CTA copy, URL, quick reply & select menu)
+- `sock.fakeVerified(...)` & `sock.sendFakeQuoted(...)`
+- `sock.resolveJid(jid, groupJid)` (LID <-> JID converter)
+- `sock.onGroupMember(...)` (`join`, `leave`, `promote`, `demote`)
+- `sock.setBio(text)` & `sock.getAvatar(jid)`
