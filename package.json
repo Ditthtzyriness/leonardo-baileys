@@ -1,8 +1,8 @@
 {
-  "name": "@senzystur/newbails",
+  "name": "leonardo-baileys",
   "type": "module",
   "version": "2.1.0",
-  "description": "Modular WhatsApp Web WebSocket library based on Baileys, with additive runtime, resilience, validation and observability toolkits",
+  "description": "Next-Gen WhatsApp Web WebSockets library maintained by Leonardo",
   "keywords": [
     "poucode",
     "baileys",
@@ -14,10 +14,10 @@
     "wabail",
     "whatsapp-bot"
   ],
-  "homepage": "https://github.com/senzystur/newbails",
+  "homepage": "https://github.com/Ditthtzyriness/leonardo-baileys#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/senzystur/newbails.git"
+    "url": "https://github.com/Ditthtzyriness/leonardo-baileys.git"
   },
   "license": "MIT",
   "author": "PouCode",
@@ -153,7 +153,7 @@
     "node": ">=20.0.0"
   },
   "bugs": {
-    "url": "https://github.com/senzystur/newbails/issues"
+    "url": "https://github.com/Ditthtzyriness/leonardo-baileys/issues"
   },
   "contributors": [
     "WhiskeySockets (original Baileys authors)"
